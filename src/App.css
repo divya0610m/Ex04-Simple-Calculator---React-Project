@@ -1,0 +1,151 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #fce7f3, #f9a8d4);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calculator {
+  width: 320px;
+  padding: 22px;
+  background: #831843;
+  border-radius: 22px;
+  box-shadow: 0 15px 35px rgba(131, 24, 67, 0.3);
+}
+
+.calculator-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.brand {
+  color: #fce7f3;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.mini-text {
+  color: #f9a8d4;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.display {
+  background: #500724;
+  min-height: 100px;
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.expression {
+  color: #fbcfe8;
+  font-size: 25px;
+  min-height: 35px;
+}
+
+.answer {
+  color: #f9a8d4;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  height: 55px;
+  border: none;
+  border-radius: 12px;
+  background: #fce7f3;
+  color: #9d174d;
+  font-size: 19px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #f9a8d4;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.operator {
+  background: #ec4899;
+  color: white;
+}
+
+.operator:hover {
+  background: #db2777;
+}
+
+.special {
+  background: #fbcfe8;
+  color: #831843;
+}
+
+.special:hover {
+  background: #f9a8d4;
+}
+
+.equals {
+  background: #be185d;
+  color: white;
+}
+
+.equals:hover {
+  background: #9d174d;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.footer {
+  color: #f9a8d4;
+  text-align: center;
+  font-size: 11px;
+  margin-top: 20px;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 400px) {
+  .calculator {
+    width: 90%;
+    padding: 18px;
+  }
+}
